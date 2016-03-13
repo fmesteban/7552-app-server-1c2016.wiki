@@ -5,3 +5,4 @@ Una vez situado en esa carpeta, correr el siguiente comando (con la ruta relativ
 
 Luego de esto, se debe compilar el código ejecutano `$ make` en la misma carpeta donde se ejecutó el comando anterior.
 El binario ejecutable que resulta de la compilación estará en dicha carpeta.
+Para posteriores compilaciones, si no se modifica la estructura de directorios, no hace falta volver a ejecutar cmake.
