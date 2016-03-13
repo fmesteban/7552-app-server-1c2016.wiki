@@ -1,4 +1,4 @@
-Para agregar un nuevo directorio, y que cmake lo reconozca a la hora de incluir bibliotecas, hay que agregar un archivo en el nuevo directorio con el nombre {{{CMakeLists.txt}}}, y el siguiente contenido:
+Para agregar un nuevo directorio, y que cmake lo reconozca a la hora de incluir bibliotecas, hay que agregar un archivo en el nuevo directorio con el nombre `CMakeLists.txt`, y el siguiente contenido:
 
     #Gets current directory name
     get_filename_component(CurrDir ${CMAKE_CURRENT_SOURCE_DIR} NAME)
