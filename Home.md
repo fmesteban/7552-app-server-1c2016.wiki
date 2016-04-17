@@ -1,6 +1,6 @@
 Welcome to the 7552-app-server-1c2016 wiki!
 
-## Cómo correr el servidor sin Docker
+## Cómo correr el servidor
 
 Desde el directorio base del repositorio, ingresar el comando:
 
