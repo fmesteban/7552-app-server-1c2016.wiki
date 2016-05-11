@@ -1,5 +1,3 @@
-Obtener conversación:
-
 El cliente envía uri: /getconversation
 El cliente envía como dato: "lucas@gmail.com:eze@gmail.com" (Los mensajes nuevos que Eze le mandó a Lucas).
 
