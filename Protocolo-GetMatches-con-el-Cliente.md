@@ -1,5 +1,3 @@
-Obtener matches:
-
 El cliente envía uri: /getmatches
 El cliente envía como dato: "lucas@gmail.com"
 
