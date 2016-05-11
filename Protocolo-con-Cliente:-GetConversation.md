@@ -1,5 +1,8 @@
 El cliente envía uri: /getconversation
-El cliente envía como dato: "lucas@gmail.com:eze@gmail.com" (Los mensajes nuevos que Eze le mandó a Lucas).
+El cliente envía como dato: 
+
+{ "emailSrc" : "lucas@gmail.com",
+  "emailDst": "eze@gmail.com"}   (Los mensajes nuevos que Eze le mandó a Lucas).
 
 El server responde con un Json que contiene todos los mensajes de la conversación: 
 
