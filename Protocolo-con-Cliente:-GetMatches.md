@@ -14,4 +14,8 @@ El server responde con un Json que contiene todos los matches (que no se enviaro
              }]
 }
 
+PD: Si no hay matches para mandar, responder con:
+{"matches": []
+}
+
  
