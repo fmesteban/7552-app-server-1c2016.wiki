@@ -6,7 +6,7 @@ El cliente envía como dato:
 
 El server responde con un Json que contiene todos los possible matches (que no se enviaron aún) con sus datos (tal cual son recibidos de shared): 
 
-{"possiblematches": [{ "name" : "nombre",
+{"possibleMatches": [{ "name" : "nombre",
                        "alias": "alias",
                        "photo_profile": "base64photo",
                        ......
