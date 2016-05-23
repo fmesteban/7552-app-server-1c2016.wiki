@@ -1,7 +1,5 @@
 Para instalar docker: sudo apt-get install docker.io
 
-## Cómo correr el servidor en Docker
-
 Desde el directorio base del repositorio, ingresar el comando:
 
 `./build-docker.sh`
