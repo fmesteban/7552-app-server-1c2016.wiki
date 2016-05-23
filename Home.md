@@ -1,9 +1,5 @@
-Welcome to the 7552-app-server-1c2016 wiki!
+# Bienvenido a 7552-app-server-1c2016 wiki!
 
-## Cómo correr el servidor
+### Para correr el servidor
 
-Desde el directorio base del repositorio, ingresar el comando:
-
-`./make-and-run-reserver.sh`
-
-Y listo, el servidor estará corriendo.
+[Cómo correr el sevidor] (https://github.com/fmesteban/7552-app-server-1c2016/wiki/C%C3%B3mo-correr-el-servidor)
