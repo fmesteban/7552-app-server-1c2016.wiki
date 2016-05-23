@@ -19,3 +19,7 @@
 ### Para correr el servidor en Docker:
 
 [Como correr el servidor en Docker] (https://github.com/fmesteban/7552-app-server-1c2016/wiki/C%C3%B3mo-correr-el-servidor-en-Docker)
+
+### Para correr las pruebas funcionales:
+
+[Como correr las pruebas funcionales] (https://github.com/fmesteban/7552-app-server-1c2016/wiki/Pruebas-Funcionales)
