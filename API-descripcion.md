@@ -1,40 +1,40 @@
 # **Protocolo con Cliente**
 
-## Register
-URI: /register
-Method: POST
-Body:
+## Register  
+URI: /register  
+Method: POST  
+Body:  
 { "name" : "nombre", "alias": "alias", "password": "password", "email": "email@domain.com", "age": "age", "sex": "sex", "interests": [{"interestType": "interest"}], “location”: { “latitude”: ­121.45356, “longitude”: 46.51119 }, "photo_profile": "base64photo" }
 
 ### Responses
-201: OK
-400: Malformed request
-500: User already registered (email already in use)
-All responses have no body.
+* 201: OK  
+* 400: Malformed request  
+* 500: User already registered (email already in use)  
+All responses have no body.  
 
 ## Login
-URI: /login
-Method: GET
-Body:
+URI: /login  
+Method: GET  
+Body:  
 {"email":"email@domain.com", "password":"password"}
 
 ### Responses
-201: OK
+* 201: OK  
 Body: JSON with all of user's information
-400: Malformed request
-500: Non-existant User
-500: Invalid password
+* 400: Malformed request
+* 500: Non-existant User
+* 500: Invalid password
 
 ## UpdateProfile
-URI: /updateprofile
-Method: PUT
-Body:
+URI: /updateprofile  
+Method: PUT  
+Body:  
 { "name" : "nombre", "alias": "alias", "password": "password", "email": "email@domain.com", "age": "age", "sex": "sex", "interests": [{"interestType": "interest"}], “location”: { “latitude”: ­121.45356, “longitude”: 46.51119 }, "photo_profile": "base64photo" }
 
 ### Responses
-201: OK
-400: Malformed Request
-500: Non-existant User
+* 201: OK
+* 400: Malformed Request
+* 500: Non-existant User  
 All responses have no body.
 
 ## Get Possible Matches (Suggestions)
