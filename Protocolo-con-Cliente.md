@@ -4,7 +4,7 @@
 URI: /register  
 Method: POST  
 Body:  
-    { "name" : "nombre", "alias": "alias", "password": "password", "email": "email@domain.com", "age": "age", "sex": "sex", "interests": [{"interestType": "interest"}], “location”: { “latitude”: ­121.45356, “longitude”: 46.51119 }, "photo_profile": "base64photo" }
+        { "name" : "nombre", "alias": "alias", "password": "password", "email": "email@domain.com", "age": "age", "sex": "sex", "interests": [{"interestType": "interest"}], “location”: { “latitude”: ­121.45356, “longitude”: 46.51119 }, "photo_profile": "base64photo" }
 
 ### Responses
 * 201: OK  
