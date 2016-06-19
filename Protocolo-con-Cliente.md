@@ -1,4 +1,5 @@
 # **Protocolo con Cliente**
+A continuciacion se describe la API del App Server.
 
 ## Register  
 URI: /register  
