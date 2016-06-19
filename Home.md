@@ -23,3 +23,7 @@
 ### Para correr las pruebas funcionales:
 
 [Como correr las pruebas funcionales] (https://github.com/fmesteban/7552-app-server-1c2016/wiki/Pruebas-Funcionales)
+
+### Protocolo con cliente:
+
+[Protocolo con cliente] (https://github.com/fmesteban/7552-app-server-1c2016/wiki/Protocolo-con-Cliente)
