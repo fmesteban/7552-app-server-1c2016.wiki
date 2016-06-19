@@ -15,7 +15,7 @@ Body:
 
 ## Login
 URI: /login  
-Method: GET  
+Method: POST 
 Body:  
 `{"email":"email@domain.com", "password":"password"}`
 
@@ -29,7 +29,7 @@ Body: JSON with all of user's information
 
 ## UpdateProfile
 URI: /updateprofile  
-Method: PUT  
+Method: POST 
 Body:  
 `{ "name" : "nombre", "alias": "alias", "password": "password", "email": "email@domain.com", "age": "age", "sex": "sex", "interests": [{"interestType": "interest"}], “location”: { “latitude”: ­121.45356, “longitude”: 46.51119 }, "photo_profile": "base64photo" }`
 
@@ -41,7 +41,7 @@ Body:
 
 ## Get Possible Matches (Suggestions)
 URI: /getpossiblematches
-Method: GET
+Method: POST 
 Body:  
 `{"email":"email@domain.com", "count":"cant of possible matches"}`
 
@@ -52,7 +52,7 @@ Body:
 
 ## Get Matches
 URI: /getmatches  
-Method: GET  
+Method: POST 
 Body:  
 `{"email":"email@domain.com"}`
 
@@ -63,7 +63,7 @@ Body:
 
 ## Like & Dislike
 URI: /like, /dislike  
-Method: PUT  
+Method: POST 
 Body:  
 `{ "emailSrc" : "email1@domain.com", "emailDst": "email2@domain.com"}`
 
@@ -73,7 +73,7 @@ Body:
 
 ## Conversation
 URI: /getconversation  
-Method: GET  
+Method: POST 
 Body:  
 `{ "emailSrc" : "lucas@gmail.com", "emailDst": "eze@gmail.com"}`
 
@@ -84,7 +84,7 @@ Body:
 
 ## Send Conversation
 URI: /sendconversation  
-Method:   
+Method: POST 
 Body:  
 `{"conversation": { "emailSrc" : "eze@gmail.com", "emailDst": "lucas@gmail.com", "messages": [{ "msg": "Hola que tal1"}, { "msg": "Hola que tal2"}, { "msg": "Hola que tal3"} ] } }`
 
