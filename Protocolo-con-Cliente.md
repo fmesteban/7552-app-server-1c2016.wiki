@@ -5,7 +5,7 @@ A continuciacion se describe la API del App Server.
 URI: /register  
 Method: POST  
 Body:  
-`{ "name" : "nombre", "alias": "alias", "password": "password", "email": "email@domain.com", "age": "age", "sex": "sex", "interests": [{"interestType": "interest"}], “location”: { “latitude”: ­121.45356, “longitude”: 46.51119 }, "photo_profile": "base64photo" }`
+`{ "name" : "nombre", "alias": "alias", "password": "password", "email": "email@domain.com", "age": "age", "sex": "sex", "interests": [{"category": "interestCategory": "value": "interest"}], “location”: { “latitude”: ­121.45356, “longitude”: 46.51119 }, "photo_profile": "base64photo" }`
 
 ### Responses
 * 201: OK  
@@ -21,7 +21,7 @@ Body:
 
 ### Responses
 * 201: OK  
-`{ "user": {"name" : "nombre", "alias": "alias", "password": "password", "email": "email@domain.com", "age": "age", "sex": "sex", "interests": [{"interestType": "interest"}], “location”: { “latitude”: ­121.45356, “longitude”: 46.51119 }, "photo_profile": "base64photo"}}`  
+`{ "user": {"name" : "nombre", "alias": "alias", "password": "password", "email": "email@domain.com", "age": "age", "sex": "sex", "interests": [{"category": "interestCategory": "value": "interest"}], “location”: { “latitude”: ­121.45356, “longitude”: 46.51119 }, "photo_profile": "base64photo"}}`  
 * 400: Malformed request
 * 500: Non-existant User
 * 500: Invalid password
@@ -30,7 +30,7 @@ Body:
 URI: /updateprofile  
 Method: POST  
 Body:  
-`{ "name" : "nombre", "alias": "alias", "email": "email@domain.com", "age": "age", "sex": "sex", "interests": [{"interestType": "interest"}], “location”: { “latitude”: ­121.45356, “longitude”: 46.51119 }, "photo_profile": "base64photo" }`
+`{ "name" : "nombre", "alias": "alias", "email": "email@domain.com", "age": "age", "sex": "sex", "interests": [{"category": "interestCategory": "value": "interest"}], “location”: { “latitude”: ­121.45356, “longitude”: 46.51119 }, "photo_profile": "base64photo" }`
 
 ### Responses
 * 200: Accepted
