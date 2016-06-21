@@ -20,9 +20,8 @@ Body:
 `{"email":"email@domain.com", "password":"password"}`
 
 ### Responses
-* 201: OK
-
-Body: JSON with all of user's information
+* 201: OK  
+`{ "user": {"name" : "nombre", "alias": "alias", "password": "password", "email": "email@domain.com", "age": "age", "sex": "sex", "interests": [{"interestType": "interest"}], “location”: { “latitude”: ­121.45356, “longitude”: 46.51119 }, "photo_profile": "base64photo"}}`  
 * 400: Malformed request
 * 500: Non-existant User
 * 500: Invalid password
@@ -48,7 +47,7 @@ Body:
 ### Responses
 201: OK  
 Body:  
-`{"possibleMatches": [{ "name" : "nombre1", "alias": "alias1", "photo_profile": "base64photo", ...... }, { "name" : "nombre2", "alias": "alias2", ...... }] }`
+`{"possibleMatches": [{"user": {"name" : "nombre1", "alias": "alias1", "photo_profile": "base64photo", ...... }}, {"user": {"name" : "nombre2", "alias": "alias2", ...... }}]}`
 
 ## Get Matches
 URI: /getmatches  
@@ -59,7 +58,7 @@ Body:
 ### Responses
 201: OK  
 Body:  
-`{"matches": [{ "name" : "nombre1", "alias": "alias1", "photo_profile": "base64photo", ...... }, { "name" : "nombre2", "alias": "alias2", ...... }] }`
+`{"matches": [{"user": {"name" : "nombre1", "alias": "alias1", "photo_profile": "base64photo", ...... }}, {"user": {"name" : "nombre2", "alias": "alias2", ...... }}]}`
 
 ## Like & Dislike
 URI: /like, /dislike  
