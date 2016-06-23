@@ -10,8 +10,7 @@ Aplicacion programada en C++. Basicamente contiene:
     * Matches: para persistir aun ante reinicios del servidor informacion de que usuario tiene match y conversaciones con que usuarios. Los mismos se guardan de la siguiente forma:  
 `        key: "matches"`  
         `value: JSON generado de la lista de matches`  
-
-(completar!)
+* mongoose: librería externa que se encarga de manejar la comunicación de red con los clientes y el shared server.
 
 # Modelo
 
