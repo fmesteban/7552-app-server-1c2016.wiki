@@ -98,6 +98,6 @@ Body:
 `{"email": "lucas@g.com", "token": "mi token"}`
 
 ### Responses
-201: OK  
+201: OK
+412: Out of time token  
 `No body.`
-412: Out of time token
