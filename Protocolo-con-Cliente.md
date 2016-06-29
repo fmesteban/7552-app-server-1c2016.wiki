@@ -92,11 +92,12 @@ Body:
 `No body.`
 
 ## Check Token
-URI: /checktokenMethod: POST
-Body:
+URI: /checktoken  
+Method: POST  
+Body:  
 `{"email": "lucas@g.com", "token": "mi token"}`
 
 ### Responses
-201: OK
-412: Out of time token  
+201: OK  
+412: Out of time token    
 `No body.`
