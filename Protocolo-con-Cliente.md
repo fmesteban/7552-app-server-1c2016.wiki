@@ -96,3 +96,8 @@ URI: /checktoken
 Method: POST
 Body:
 `{"email": "lucas@g.com", "token": "mi token"}`
+
+### Responses
+201: OK  
+`No body.`
+412: Out of time token
