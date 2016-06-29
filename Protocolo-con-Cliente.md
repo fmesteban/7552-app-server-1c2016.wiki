@@ -92,8 +92,7 @@ Body:
 `No body.`
 
 ## Check Token
-URI: /checktoken
-Method: POST
+URI: /checktokenMethod: POST
 Body:
 `{"email": "lucas@g.com", "token": "mi token"}`
 
