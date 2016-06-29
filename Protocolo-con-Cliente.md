@@ -8,7 +8,7 @@ Body:
 `{ "name" : "nombre", "alias": "alias", "password": "password", "email": "email@domain.com", "age": "age", "sex": "sex", "interests": [{"category": "interestCategory": "value": "interest"}], “location”: { “latitude”: ­121.45356, “longitude”: 46.51119 }, "photo_profile": "base64photo" }`
 
 ### Responses
-* 201: OK  
+* 201: {"token": "token"}  
 * 400: Malformed request  
 * 500: User already registered (email already in use)  
 `All responses have no body.`
@@ -21,7 +21,7 @@ Body:
 
 ### Responses
 * 201: OK  
-`{ "user": {"name" : "nombre", "alias": "alias", "password": "password", "email": "email@domain.com", "age": "age", "sex": "sex", "interests": [{"category": "interestCategory": "value": "interest"}], “location”: { “latitude”: ­121.45356, “longitude”: 46.51119 }, "photo_profile": "base64photo"}}`  
+`{ "user": {"name" : "nombre", "alias": "alias", "password": "password", "email": "email@domain.com", "age": "age", "sex": "sex", "interests": [{"category": "interestCategory", "value": "interest"}], “location”: { “latitude”: ­121.45356, “longitude”: 46.51119 }, "photo_profile": "base64photo"}, "token": "token"}`  
 * 400: Malformed request
 * 500: Non-existant User
 * 500: Invalid password
@@ -90,3 +90,9 @@ Body:
 ### Responses
 201: OK  
 `No body.`
+
+## Check Token
+URI: /checktoken
+Method: POST
+Body:
+`{"email": "lucas@g.com", "token": "mi token"}`
